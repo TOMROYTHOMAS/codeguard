@@ -1,0 +1,38 @@
+[
+    {
+        "issue_id": "ISSUE-0001",
+        "review_id": "REVIEW-20260726-111104",
+        "project_path": "D:\\langchain_tutorial",
+        "file_path": "hello0.py",
+        "line_number": null,
+        "severity": "critical",
+        "category": "syntax_error",
+        "description": "This file contains invalid Python code (no valid statements/definitions), which will cause a syntax error if run or imported.",
+        "evidence": "File content is: `ksdbvfuineuionioeneio` with no quotes/comments, making it invalid Python syntax.",
+        "created_at": "2026-07-26T11:11:41.374378"
+    },
+    {
+        "issue_id": "ISSUE-0002",
+        "review_id": "REVIEW-20260726-111104",
+        "project_path": "D:\\langchain_tutorial",
+        "file_path": "CH_3/init_db.py",
+        "line_number": null,
+        "severity": "medium",
+        "category": "resource_management",
+        "description": "SQLite connection is opened but never closed, which can leak resources and/or lock the database.",
+        "evidence": "The script creates a connection with `conn=sqlite3.connect('saledb/sales.db')` but does not call `conn.close()` and does not use a context manager.",
+        "created_at": "2026-07-26T11:11:44.046961"
+    },
+    {
+        "issue_id": "ISSUE-0003",
+        "review_id": "REVIEW-20260726-111104",
+        "project_path": "D:\\langchain_tutorial",
+        "file_path": "CH_3/2_ReactDB_Agent.ipynb",
+        "line_number": null,
+        "severity": "high",
+        "category": "runtime_error",
+        "description": "Notebook content cannot be parsed as JSON, so it cannot be executed or processed by tooling that expects valid notebook JSON.",
+        "evidence": "Tool output: `[Unable to parse notebook contents as JSON.]`",
+        "created_at": "2026-07-26T11:11:46.780095"
+    }
+]
